@@ -1,0 +1,54 @@
+name: Refresh gallery
+on:
+  schedule:
+    - cron: '27 */4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: shy-valentina
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - if: github.event_name != 'push'
+        run: python3 -m pip install Pillow==13.0.0 yt-dlp==2026.12.12 playwright==1.66.1
+      - if: github.event_name != 'push'
+        id: videos
+        continue-on-error: true
+        run: python3 scripts/playlists.py
+      - if: github.event_name != 'push'
+        id: music
+        continue-on-error: true
+        run: python3 scripts/music.py
+      - run: node scripts/build.mjs
+      - name: Save checked updates
+        id: save
+        run: |
+          git add art content
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Shy Valentina'
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'schedule' || steps.save.outputs.changed == 'true'
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        if: github.event_name != 'schedule' || steps.save.outputs.changed == 'true'
+
+
+      - if: steps.videos.outcome == 'failure' || steps.music.outcome == 'failure'
+        run: |
+          echo "::error::One catalogue failed. Check the logs. The next run will retry."
+          exit 1

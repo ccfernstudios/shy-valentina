@@ -1,0 +1,140 @@
+[
+  {
+    "title": "You Spoke and Stole My Heart",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/you-spoke-and-stole-my-heart-single/6847304633",
+    "picture": "release-6847304633",
+    "spotify": "https://open.spotify.com/album/3oN1Zj8oNjFhQlBaZXHIxu"
+  },
+  {
+    "title": "What Am I Gonna Do With You",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/what-am-i-gonna-do-with-you-single/6847305294",
+    "picture": "release-6847305294",
+    "spotify": "https://open.spotify.com/album/4tA6Tx0SBtCBzNaNGNnLYP"
+  },
+  {
+    "title": "Softly Into Love",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/softly-into-love-single/6847304630",
+    "picture": "release-6847304630",
+    "spotify": "https://open.spotify.com/album/1zGKUd39zggASG2dz6440Q"
+  },
+  {
+    "title": "Seven Hours Away",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/seven-hours-away-single/6847305272",
+    "picture": "release-6847305272",
+    "spotify": "https://open.spotify.com/album/3nGUmfME8J7qjRLweBeOfW"
+  },
+  {
+    "title": "Second Date",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/second-date-single/6847304543",
+    "picture": "release-6847304543",
+    "spotify": "https://open.spotify.com/album/4ym1uerMl728wq3AUP9uod"
+  },
+  {
+    "title": "Only Us",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/only-us-single/6847304465",
+    "picture": "release-6847304465",
+    "spotify": "https://open.spotify.com/album/1ofe1oravpzMQgtZ2ovo5a"
+  },
+  {
+    "title": "Every Morning You're There",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/every-morning-youre-there-single/6847304386",
+    "picture": "release-6847304386",
+    "spotify": "https://open.spotify.com/album/4sNGcXE44sYZmpG4FKuGXI"
+  },
+  {
+    "title": "A Little Closer",
+    "date": "2026-12-18",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/a-little-closer-single/6847282173",
+    "picture": "release-6847282173",
+    "spotify": "https://open.spotify.com/album/7o5jJeb7GoYXyIIHiIHmc7"
+  },
+  {
+    "title": "I'm Stalking You",
+    "date": "2026-12-16",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/im-stalking-you-single/6847304312",
+    "picture": "release-6847304312",
+    "spotify": "https://open.spotify.com/album/6Agcg9pCu7css9NmvP5LfD"
+  },
+  {
+    "title": "Santa, Slide On By",
+    "date": "2026-11-20",
+    "album": true,
+    "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463",
+    "tracks": [
+      {
+        "title": "Santa, Slide on By",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211464",
+        "spotify": "https://open.spotify.com/track/7cUhNwUb9cuipnN3LgE1Dk"
+      },
+      {
+        "title": "Glowing Tonight",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211466",
+        "spotify": "https://open.spotify.com/track/7fr8VoVsdOqmD7mKntmFmQ"
+      },
+      {
+        "title": "Ring-A-Ling, Ring It Out",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211467",
+        "spotify": "https://open.spotify.com/track/5qZqZ5G2AKBimhvoYipuSx"
+      },
+      {
+        "title": "Steady Heart",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211468",
+        "spotify": "https://open.spotify.com/track/6aigUy7WncibJBdRbfajyU"
+      },
+      {
+        "title": "Hoof Hoof Hoof",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211469",
+        "spotify": "https://open.spotify.com/track/26KGIIda8YvB5f2X0pO48b"
+      },
+      {
+        "title": "Joy is Here",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211470",
+        "spotify": "https://open.spotify.com/track/6gw0m9KGGdlaTzmp873LZJ"
+      },
+      {
+        "title": "Hush Tonight",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211741",
+        "spotify": "https://open.spotify.com/track/4NY1kI1oCN8iMP17HWvPAk"
+      },
+      {
+        "title": "Light It Up",
+        "apple": "https://music.apple.com/us/album/santa-slide-on-by/6834211463?i=6834211742",
+        "spotify": "https://open.spotify.com/track/0bkFnl2W1PJAsJd1posC4b"
+      }
+    ],
+    "picture": "release-6834211463",
+    "spotify": "https://open.spotify.com/album/6mV3O9qOyH0OWeYyi273IG"
+  },
+  {
+    "title": "What Am I Gonna Do With You?",
+    "date": "2026-05-31",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/what-am-i-gonna-do-with-you-single/6775334601",
+    "picture": "release-6775334601",
+    "spotify": "https://open.spotify.com/album/5Tji3ynz4v9hccKD7NMbfv"
+  },
+  {
+    "title": "Beautiful Stalker",
+    "date": "2026-05-31",
+    "album": false,
+    "apple": "https://music.apple.com/us/album/beautiful-stalker-single/6775320101",
+    "picture": "release-6775320101",
+    "spotify": "https://open.spotify.com/album/3bSJRL3aGd0x4TxFJtdzts"
+  }
+]
